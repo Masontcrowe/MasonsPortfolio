@@ -1,0 +1,43 @@
+# ----- Secrets and local settings (never upload) -----
+.env
+.env.*
+!.env.example
+
+# ----- Python backend -----
+venv/
+.venv/
+venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ----- Local database files -----
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+
+# ----- Editor settings -----
+.vscode/
+.idea/
+*.code-workspace
+
+# ----- Windows / Mac system files -----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ----- Logs and temporary files -----
+*.log
+*.tmp
+*.bak
+~$*
+
+# ----- Work-in-progress and private files -----
+drafts/
+private/
+*.zip
+
+# ----- Node (only if you add build tools later) -----
+node_modules/
