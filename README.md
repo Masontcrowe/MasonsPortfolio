@@ -4,7 +4,7 @@ My personal portfolio website, built from scratch with plain HTML, CSS and JavaS
 
 ## Live Site
 
-Coming soon on GitHub Pages: `https://your-username.github.io`
+Coming soon on GitHub Pages: `https://masontcrowe.github.io/MasonsPortfolio/`
 
 ## About Me
 
@@ -19,32 +19,34 @@ I'm a Data Analytics Manager in Internal Audit, working with SQL, SSRS and Pytho
 ## Project Structure
 
 ```
-├── frontend/              The website (published to GitHub Pages)
-│   ├── index.html         Home page
-│   ├── about.html         About me
-│   ├── contact.html       Contact page
-│   ├── _template.html     Starting point for new pages
-│   ├── css/style.css      All site styling
-│   ├── js/layout.js       Shared navbar and footer
-│   ├── js/links.js        Profile links (LinkedIn, GitHub, email)
-│   └── images/            Photos and icons
-├── backend/               Future API and database (not built yet)
-├── .github/workflows/     Publishes frontend/ to GitHub Pages
+├── frontend/                  The website (published to GitHub Pages)
+│   ├── index.html             Home page
+│   ├── about.html             About me
+│   ├── contact.html           Contact page
+│   ├── _template.html         Starting point for new pages
+│   └── assets/
+│       ├── css/style.css      All site styling
+│       ├── img/               Photos and icons
+│       └── js/
+│           ├── layout.js      Shared navbar and footer
+│           └── links.js       Profile links (LinkedIn, GitHub, email)
+├── backend/                   Future API and database (not built yet)
+├── .github/workflows/         Publishes frontend/ to GitHub Pages
 ├── .gitignore
-└── README.md
+└── [README.md](coworker-file://0ed355c6-e6aa-5eab-9db4-180e78af4a83/README.md)
 ```
 
 ## How It Works
 
-- **Shared navbar and footer:** `js/layout.js` builds the same header and footer on every page, so menu changes are made in one place.
-- **Profile links:** `js/links.js` stores my links once. Any link written as `<a data-link="linkedin">` is filled in automatically.
-- **Shared styling:** every page uses `css/style.css`.
+- **Shared navbar and footer:** `frontend/assets/js/layout.js` builds the same header and footer on every page, so menu changes are made in one place.
+- **Profile links:** `frontend/assets/js/links.js` stores my links once. Any link written as `<a data-link="linkedin">` is filled in automatically.
+- **Shared styling:** every page uses `frontend/assets/css/style.css`.
 
 ## Run It Locally
 
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/your-repo-name.git
+   git clone https://github.com/Masontcrowe/MasonsPortfolio.git
    ```
 2. Open the folder in VS Code.
 3. Right-click `frontend/index.html` and choose **Open with Live Server**, or just double-click it.
@@ -52,16 +54,16 @@ I'm a Data Analytics Manager in Internal Audit, working with SQL, SSRS and Pytho
 ## Add a New Page
 
 1. Copy `frontend/_template.html` and rename it (for example, `projects.html`).
-2. Add the page to the `MENU` list in `frontend/js/layout.js`:
+2. Add the page to the `MENU` list in `frontend/assets/js/layout.js`:
    ```js
    { label: "Projects", href: "projects.html" },
    ```
 
 ## Contact
 
-- LinkedIn: [your profile](https://www.linkedin.com/in/your-name)
-- GitHub: [your-username](https://github.com/your-username)
-- Email: masontcrowe@gmail.com
+- LinkedIn: [Mason Crowe](https://www.linkedin.com/in/mason-crowe/)
+- GitHub: [Masontcrowe](https://github.com/Masontcrowe)
+- Email: [Gmail](masontcrowe@gmail.com)
 
 ## License
 
